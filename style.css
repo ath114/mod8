@@ -1,0 +1,177 @@
+:root {
+  --bg: #121212;
+  --surface: #1e1e1e;
+  --surface-hover: #2a2a2a;
+  --text: #ffffff;
+  --text-muted: #a0a0a0;
+  --purple: #8d56fd;
+  --magenta: #e056fd;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  border-radius: 0;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input:focus,
+button:focus {
+  outline: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+header {
+  background-color: var(--surface);
+  border-bottom: 2px solid var(--purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  margin: 0 0 30px;
+  font-weight: 600;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+form {
+  position: relative;
+  width: 500px;
+  max-width: 100%;
+  display: flex;
+}
+
+form input {
+  background-color: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--text-muted);
+  border-radius: 0;
+  font-size: 16px;
+  padding: 15px 20px;
+  width: 100%;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+form input:focus {
+  border-color: var(--magenta);
+}
+
+form button {
+  background-color: var(--purple);
+  border: 0;
+  border-radius: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 15px 30px;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: var(--magenta);
+}
+
+.container {
+  margin: 30px auto;
+  max-width: 100%;
+  width: 600px;
+  padding: 0 20px;
+}
+
+.placeholder-text {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.container h2 {
+  font-weight: 600;
+  text-align: left;
+  margin-bottom: 20px;
+  color: var(--magenta);
+  border-bottom: 1px solid var(--surface);
+  padding-bottom: 10px;
+}
+
+.lyrics-text {
+  display: block;
+  text-align: left;
+  line-height: 2;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+ul.songs {
+  list-style-type: none;
+  border: 1px solid var(--surface);
+}
+
+ul.songs li {
+  background-color: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--surface);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-left: 4px solid transparent;
+}
+
+ul.songs li:last-child {
+  border-bottom: none;
+}
+
+ul.songs li:hover {
+  background-color: var(--surface-hover);
+  border-left: 4px solid var(--purple);
+}
+
+.btn {
+  background-color: transparent;
+  border: 1px solid var(--purple);
+  color: var(--purple);
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--purple);
+  color: #fff;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.centered button {
+  padding: 10px 25px;
+  font-size: 1rem;
+}

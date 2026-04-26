@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <title>Lyrics Search</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Lyrics Search</h1>
+      <form id="form">
+        <input
+          type="text"
+          id="search"
+          placeholder="Enter artist or song name..."
+          autocomplete="off"
+        />
+        <button>Search</button>
+      </form>
+    </header>
+
+    <div id="controls" class="container hidden">
+      <button id="back-btn" class="btn">Back to Results</button>
+    </div>
+
+    <div id="result" class="container">
+      <p class="placeholder-text">Results will be displayed here</p>
+    </div>
+    
+    <div id="more" class="container centered"></div>
+  </body>
+</html>
